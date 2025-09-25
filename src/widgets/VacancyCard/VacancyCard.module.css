@@ -1,0 +1,391 @@
+/** full view */
+.container_full {
+   width: 100%;
+   max-width: 1164px;
+}
+
+.block {
+   background-color: white;
+   border-radius: 8px;
+   white-space: pre-wrap; /** учитываем пробелы и мереносы строк */
+   padding: 24px;
+   margin-bottom: 12px;
+}
+
+.header_block {
+   position: sticky;
+   top: 0;
+}
+
+.btn_back {
+   position: absolute;
+   top: 25px;
+   left: -65px;
+   display: flex;
+   color: var(--main-color);
+   background-color: #eceef4;
+   padding: 6px;
+}
+.btn_img {
+   width: 32px;
+}
+
+.vacancy_title_full {
+   margin-bottom: 16px;
+}
+
+.headling {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin-bottom: 4px;
+}
+
+.vacancy_name_full {
+   font-size: 40px;
+   font-weight: 600;
+   line-height: 48px;
+   width: 815px;
+}
+
+.company {
+   font-size: 24px;
+   font-weight: 400;
+   line-height: 32px;
+}
+
+.company_name_full {
+   font-size: 24px;
+   font-weight: 400;
+   line-height: 32px;
+   color: var(--link-text);
+}
+
+.salary_full {
+   font-size: 24px;
+   font-weight: 600;
+   line-height: 32px;
+   margin-bottom: 16px;
+}
+
+.parameters_full {
+   display: flex;
+   flex-wrap: wrap;
+   align-items: center;
+   gap: 8px;
+   margin-bottom: 0;
+}
+
+.created_date_full {
+   display: inline-block;
+   margin-left: auto;
+   color: var(--secondary-text);
+}
+
+.response_btn_full {
+   font-size: 14px;
+   font-weight: 400;
+   line-height: 20px;
+   color: white;
+   width: 240px;
+   height: 36px;
+   background-color: var(--main-color);
+   border-radius: 8px;
+   padding: 8px;
+}
+
+.about_job {
+   display: flex;
+   flex-direction: column;
+   flex-wrap: wrap;
+   gap: 12px;
+   height: 180px;
+}
+
+.job_setting {
+   font-size: 16px;
+   font-weight: 400;
+   line-height: 24px;
+   width: 410px;
+   color: var(--secondary-text);
+   text-overflow: ellipsis;
+   text-wrap: nowrap;
+   overflow: hidden;
+}
+
+.job_setting span {
+   color: var(--primary-text);
+}
+
+.vacancy_short_description {
+   margin-bottom: 20px;
+}
+
+.vacancy_description_title {
+   margin-bottom: 8px;
+}
+
+.vacancy_description_title {
+   font-size: 18px;
+   font-weight: 600;
+   line-height: 28px;
+}
+
+.candidate_responsibilities,
+.candidate_requirements {
+   margin-bottom: 20px;
+}
+
+.about_company {
+   background-color: var(--component-background);
+}
+
+.skills {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 8px;
+}
+
+.skill {
+   border: 1px solid #f5f6f9;
+   background-color: #f5f6f9;
+   border-radius: 8px;
+   padding: 4px 12px;
+}
+
+.company_title {
+   font-size: 24px;
+   font-weight: 400;
+   line-height: 32px;
+   color: var(--link-text);
+   margin-bottom: 8px;
+}
+
+.city_country {
+   display: inline-block;
+   font-size: 16px;
+   font-weight: 400;
+   line-height: 24px;
+   color: var(--secondary-text);
+   margin-bottom: 12px;
+}
+
+.company_description {
+   font-size: 16px;
+   font-weight: 400;
+   line-height: 24px;
+   color: var(--primary-text);
+}
+
+/** small view */
+.container {
+   display: flex;
+   flex-direction: column;
+   flex: 1 1 500px;
+   background-color: white;
+   border-radius: 8px;
+   padding: 30px;
+   cursor: pointer;
+}
+
+.preview_img {
+   width: 100%;
+   height: 140px;
+   object-fit: cover;
+   border-radius: 8px;
+   margin-bottom: 24px;
+}
+
+.vacancy_title {
+   display: flex;
+   flex-direction: column;
+   margin-bottom: 24px;
+}
+
+.title {
+   font-size: 32px;
+   font-weight: 600;
+   line-height: 40px;
+   color: var(--link-text);
+   margin-bottom: 4px;
+   width: 335px;
+   overflow: hidden;
+}
+
+.company_name {
+   font-size: 16px;
+   font-weight: 400;
+   line-height: 24px;
+   color: var(--primary-text);
+}
+
+.salary {
+   font-size: 23px;
+   font-weight: 600;
+   line-height: 32px;
+   color: var(--primary-text);
+   margin-bottom: 24px;
+}
+
+.after_taxes {
+   font-size: 16px;
+   font-weight: 400;
+   line-height: 24px;
+   color: var(--secondary-text);
+   margin-left: 12px;
+}
+
+.parameters {
+   display: flex;
+   flex-wrap: wrap;
+   align-items: center;
+   gap: 8px;
+   margin-bottom: 24px;
+}
+
+.places_count,
+.experience,
+.format,
+.employment {
+   height: 28px;
+   line-height: normal;
+   background-color: #f5f6f9;
+   border-radius: 8px;
+   padding: 4px 12px;
+   color: var(--secondary-text);
+}
+
+.places_count {
+   background-color: #edf2ff;
+   color: var(--main-color);
+}
+
+.bottom_conrainer {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   margin-block-start: auto;
+}
+
+.response_btn {
+   font-size: 14px;
+   font-weight: 400;
+   line-height: 20px;
+   width: 40%;
+   color: white;
+   background-color: var(--main-color);
+   border-radius: 8px;
+   padding: 8px;
+}
+
+.created_date {
+   font-size: 14px;
+   color: var(--secondary-text);
+}
+
+@media (min-width: 1921px) {
+   .container {
+      flex-grow: 0;
+   }
+}
+
+@media (min-width: 1367px) and (max-width: 1920px) {
+   .container {
+      max-width: 30%;
+      padding: 32px;
+   }
+
+   .preview_img {
+      margin-bottom: 24px;
+   }
+
+   .vacancy_title {
+      margin-bottom: 16px;
+   }
+
+   .vacancy_title {
+      margin-bottom: 24px;
+   }
+
+   .title {
+      font-size: 24px;
+      line-height: 32px;
+   }
+
+   .salary {
+      font-size: 18px;
+      line-height: 28px;
+      margin-bottom: 16px;
+   }
+}
+
+@media (min-width: 769px) and (max-width: 1366px) {
+   .container {
+      max-width: 45%;
+      padding: 24px;
+   }
+
+   .preview_img {
+      margin-bottom: 16px;
+   }
+
+   .vacancy_title {
+      margin-bottom: 16px;
+   }
+
+   .title {
+      font-size: 24px;
+      line-height: 32px;
+   }
+
+   .salary {
+      font-size: 18px;
+      line-height: 28px;
+      margin-bottom: 16px;
+   }
+}
+
+@media (max-width: 768px) {
+   .container {
+      flex: 0;
+      min-width: 320px;
+      width: 100%;
+      height: 452px;
+      padding: 12px;
+   }
+
+   .preview_img {
+      margin-bottom: 16px;
+   }
+
+   .vacancy_title {
+      margin-bottom: 16px;
+   }
+
+   .title {
+      font-size: 24px;
+      line-height: 32px;
+   }
+
+   .salary {
+      font-size: 18px;
+      line-height: 28px;
+      margin-bottom: 16px;
+   }
+
+   .after_taxes {
+      display: block;
+      margin-left: 0;
+   }
+
+   .bottom_conrainer {
+      display: flex;
+      flex-direction: column;
+      align-items: end;
+   }
+
+   .response_btn {
+      width: 100%;
+      margin-bottom: 3px;
+   }
+}

@@ -1,0 +1,54 @@
+.header {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   margin-bottom: 12px;
+}
+
+.breadcrumbs ol {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 100%;
+   gap: 8px;
+}
+
+.breadcrumbs ol li {
+   display: flex;
+   align-items: center;
+}
+
+.header_input_container {
+   position: relative;
+   display: flex;
+   align-items: center;
+}
+.header_input_container::before {
+   content: '';
+   position: absolute;
+   left: 8px;
+   top: 50%;
+   transform: translateY(-50%);
+   width: 24px;
+   height: 24px;
+   background: url('/imgs/vacancies/search.svg') no-repeat center / contain;
+   pointer-events: none;
+}
+
+.header_input {
+   width: 256px;
+   height: 40px;
+   border: 1px solid rgb(206, 200, 200);
+   border-radius: 8px;
+   padding: 8px;
+   padding-left: 36px;
+   margin-right: 12px;
+}
+
+.header_button_help {
+   width: 40px;
+   height: 40px;
+   background-image: url('/imgs/header/help-btn.svg');
+   background-repeat: no-repeat;
+   background-color: var(--main-background-color);
+}

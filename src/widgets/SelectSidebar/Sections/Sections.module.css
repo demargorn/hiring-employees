@@ -1,0 +1,237 @@
+.heading {
+   font-size: 24px;
+   font-weight: 600;
+   line-height: 32px;
+   margin-bottom: 8px;
+}
+
+.description {
+   font-size: 16px;
+   font-weight: 400;
+   line-height: 24px;
+   color: var(--secondary-text);
+   margin-bottom: 32px;
+}
+
+.input_container {
+   position: relative;
+   display: flex;
+   gap: 1vw;
+   width: 100%;
+   margin-bottom: 28px;
+}
+
+.position {
+   margin-bottom: 32px;
+}
+
+.input_container:last-child {
+   margin-top: -8px;
+}
+
+.input_vacancy_name {
+   width: 75%;
+}
+.input_vacancy_qty {
+   width: 25%;
+}
+
+.input_label {
+   display: inline-block;
+   font-size: 16px;
+   font-weight: 400;
+   line-height: 24px;
+   margin-bottom: 4px;
+   text-overflow: ellipsis;
+   white-space: nowrap;
+   overflow: hidden;
+   cursor: pointer;
+}
+
+.input_text,
+.input_textarea {
+   font-size: 16px;
+   line-height: 24px;
+   width: 100%;
+   border: 1px solid #e2e5ee;
+   border-radius: 8px;
+   padding: 16px;
+}
+
+.input_textarea {
+   resize: vertical;
+}
+
+.textarea_container {
+   margin-bottom: 16px;
+}
+
+.input_text::placeholder,
+.input_textarea::placeholder {
+   color: var(--secondary-text);
+}
+
+.input_text:active,
+.input_textarea:active {
+   border-color: var(--main-color);
+}
+
+.select_status {
+   font-size: 16px;
+   font-weight: 400;
+   line-height: 24px;
+   width: 100%;
+   border: 1px solid #e2e5ee;
+   border-radius: 8px;
+   padding: 16px;
+}
+
+.notice_container {
+   width: 100%;
+   background-image: url('/imgs/create-vacancy/warning.svg');
+   background-repeat: no-repeat;
+   background-position: 10px;
+   background-color: #fcf0ca;
+   border-radius: 8px;
+   padding: 14px;
+   padding-left: 52px;
+   margin-top: 10px;
+   margin-bottom: 28px;
+}
+.notice_text {
+   font-size: 15px;
+   font-weight: 400;
+   line-height: 24px;
+   color: #9e7a24;
+}
+
+.customer {
+   display: block;
+   margin-bottom: 24px;
+}
+
+.input_title {
+   font-size: 18px;
+   font-weight: 600;
+   line-height: 28px;
+   margin-bottom: 16px;
+}
+
+.customer_name,
+.customer_tel,
+.company,
+.company_id,
+.country,
+.region,
+.city,
+.format,
+.schedule,
+.schedule_form,
+.employment,
+.employment_form,
+.date,
+.customer_mail,
+.customer_telegram,
+.customer_whatsapp,
+.period,
+.frequency,
+.vacancy_img,
+.preview_img {
+   width: 50%;
+}
+
+.salary {
+   width: 35%;
+}
+
+.currency {
+   width: 10%;
+}
+
+.taxes {
+   display: flex;
+   align-items: center;
+   gap: 8px;
+   margin-top: 15px;
+}
+
+.budget {
+   display: block;
+   width: 90%;
+}
+
+.label_container {
+   display: block;
+}
+
+.multiselect_container {
+   margin-bottom: 32px;
+}
+
+.multiselect_checked_items_container {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 10px;
+}
+
+.dropdown_container {
+   width: 100%;
+   border: 1px solid #e2e5ee;
+   border-radius: 8px;
+   background-color: white;
+   z-index: 10;
+}
+
+.multiselect_dropdown_items {
+   max-height: 240px;
+   overflow-y: auto;
+}
+
+.multiselect_dropdown_item {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 8px 16px;
+   cursor: pointer;
+}
+
+.multiselect_dropdown_item:hover {
+   background-color: #edf2ff;
+}
+
+.multiselect_dropdown_item_checkbox {
+   flex-basis: 40px;
+   width: 16px;
+   height: 16px;
+   margin-block: auto;
+   background: var(--main-background-color);
+}
+
+.multiselect_checked_items {
+   font-size: 14px;
+   font-weight: 400;
+   line-height: 20px;
+   background-color: #f5f6f9;
+   padding: 5px;
+   padding-right: 30px;
+   border: 1px solid #e2e5ee;
+   border-radius: 8px;
+   color: var(--primary-text);
+   cursor: pointer;
+}
+
+.multiselect_item_close {
+   background-image: url('/imgs/create-vacancy/cross.svg');
+   background-repeat: no-repeat;
+   background-position: center;
+   width: 20px;
+   margin-left: -30px;
+}
+
+.details {
+   margin-bottom: 32px;
+}
+
+.education_container {
+   margin-bottom: 32px;
+}
